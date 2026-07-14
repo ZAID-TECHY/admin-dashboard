@@ -1,0 +1,104 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ── NORDIC SLATE & MINT — LIGHT THEME ────────────────── */
+:root,
+[data-theme="light"] {
+  --bg: #eef1f6;
+  --surface: #ffffff;
+  --surface2: #f4f6fa;
+  --border: rgba(15, 23, 42, 0.08);
+  --border2: rgba(15, 23, 42, 0.14);
+
+  --text: #0f172a;
+  --text2: #475569;
+  --muted: #94a3b8;
+
+  --primary: #10b981;
+  --primary-light: rgba(16, 185, 129, 0.12);
+  --primary-hover: #059669;
+
+  --green: #10b981;
+  --green-light: rgba(16, 185, 129, 0.12);
+  --red: #ef4444;
+  --red-light: rgba(239, 68, 68, 0.12);
+  --amber: #f59e0b;
+  --amber-light: rgba(245, 158, 11, 0.12);
+  --blue: #3b82f6;
+  --blue-light: rgba(59, 130, 246, 0.12);
+
+  --sidebar-w: 260px;
+  --sidebar-gap: 1.25rem;
+  --radius: 1rem;      /* 16px */
+  --radius-sm: 0.75rem; /* 12px */
+  --shadow: 0 1px 4px rgba(15, 23, 42, 0.06), 0 4px 16px rgba(15, 23, 42, 0.05);
+  --shadow-lg: 0 12px 32px rgba(16, 185, 129, 0.16);
+  --ff: "Space Grotesk", sans-serif;
+}
+
+/* ── NORDIC SLATE & MINT — DARK THEME ─────────────────── */
+[data-theme="dark"] {
+  --bg: #0f172a;
+  --surface: #1e293b;
+  --surface2: #263449;
+  --border: rgba(255, 255, 255, 0.08);
+  --border2: rgba(255, 255, 255, 0.14);
+
+  --text: #f3f4f6;
+  --text2: #cbd2dd;
+  --muted: #9ca3af;
+
+  --primary: #34d399;
+  --primary-light: rgba(52, 211, 153, 0.14);
+  --primary-hover: #10b981;
+
+  --green: #34d399;
+  --green-light: rgba(52, 211, 153, 0.15);
+  --red: #f87171;
+  --red-light: rgba(248, 113, 113, 0.15);
+  --amber: #fbbf24;
+  --amber-light: rgba(251, 191, 36, 0.15);
+  --blue: #38bdf8;
+  --blue-light: rgba(56, 189, 248, 0.15);
+
+  --shadow: 0 1px 4px rgba(0, 0, 0, 0.35), 0 4px 20px rgba(0, 0, 0, 0.25);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.45);
+}
+
+html,
+body {
+  width: 100%;
+  overflow-x: hidden;
+}
+body {
+  font-family: var(--ff);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.6;
+  transition:
+    background 0.3s,
+    color 0.3s;
+}
+input,
+button,
+select,
+textarea {
+  font-family: var(--ff);
+}
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border2);
+  border-radius: 4px;
+}
